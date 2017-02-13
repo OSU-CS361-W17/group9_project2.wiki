@@ -4,3 +4,5 @@ Since they are familiar with dragging and dropping objects in a game from playin
 
 Since our target user already knows the rules of battleship, there won't be a dedicated instruction screen. However, there will be a text box that displays game updates to keep the user informed because they aren't technology experts. 
 
+Since the user is a college student, they will likely be playing on a laptop. Therefore, our game will be optimized for playing in a basic internet browser such as chrome and a 16:9 ratio. 
+
