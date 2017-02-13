@@ -1,1 +1,3 @@
 Our target user will be someone who is already familiar with the rules battleship, but they are not experts with technology. They are a college student that stays current with pop culture trends and social media apps. They aren't gamers, but occasionally play games on their phone such as flappy bird or clash of clans.  
+
+Since they are familiar with dragging and dropping objects in a game from playing clash of clans, then we will implement a similar interaction in our battleship game. 
