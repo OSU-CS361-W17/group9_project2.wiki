@@ -2,5 +2,5 @@ Our target user will be someone who is already familiar with the rules battleshi
 
 Since they are familiar with dragging and dropping objects in a game from playing clash of clans, then we will implement a similar interaction in our battleship game for placing ships. 
 
-Since our target user already knows the rules of battleship, there won't be a dedicated instruction screen. However, there will be a text box that displays game updates to keep the user informed. 
+Since our target user already knows the rules of battleship, there won't be a dedicated instruction screen. However, there will be a text box that displays game updates to keep the user informed because they aren't technology experts. 
 
