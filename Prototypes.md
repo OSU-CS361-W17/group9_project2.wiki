@@ -1,9 +1,9 @@
 ## Will's Prototypes
 
 ## Ethan's Prototypes
-![](http://imgur.com/ewtQ2g4)
-![](http://imgur.com/pYgH5Xw)
-![](http://imgur.com/l5YP3pC)
+![](http://imgur.com/ewtQ2g4.png)
+![](http://imgur.com/pYgH5Xw.png)
+![](http://imgur.com/l5YP3pC.png)
 
 ## Francisco's Prototypes
 
