@@ -6,7 +6,7 @@
 ## Ethan's Prototypes
 ![](http://imgur.com/ewtQ2g4.png)
 ![](http://imgur.com/pYgH5Xw.png)
-![](http://imgur.com/l5YP3pC.png)
+![](http://imgur.com/vaWV0Dq.png)
 
 ## Francisco's Prototypes
 
