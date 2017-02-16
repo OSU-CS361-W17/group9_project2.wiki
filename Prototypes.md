@@ -1,7 +1,7 @@
 ## Will's Prototypes
-![](http://imgur.com/IhsN0mp)
-![](http://imgur.com/0Mg3g9T)
-![](http://imgur.com/a/IFEwe)
+![](http://i.imgur.com/pwIAoHQ.png)
+![](http://i.imgur.com/1tJC9m0.png)
+![](http://i.imgur.com/f3LIQhZ.png)
 
 ## Ethan's Prototypes
 ![](http://imgur.com/ewtQ2g4.png)
