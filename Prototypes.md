@@ -1,5 +1,6 @@
 ## Will's Prototypes
-![One of three best.](http://i.imgur.com/pwIAoHQ.png)
+One of three best. 
+![](http://i.imgur.com/pwIAoHQ.png)
 ![](http://i.imgur.com/1tJC9m0.png)
 ![](http://i.imgur.com/f3LIQhZ.png)
 
